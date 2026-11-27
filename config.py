@@ -234,7 +234,7 @@ async def find_first_alive_async(proxies: list, concurrency: int | None = None) 
 
 
 def _get_dynamic_warp_enabled() -> bool:
-    return _cfg_get("enable_warp", False)
+    return _cfg_get("enable_warp", True)
 
 def should_force_max_res(
     extractor_key: str = "",
