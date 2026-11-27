@@ -37,7 +37,7 @@ def portable_recordings_dir(value, default=None, os_name=None):
     return text or fallback
 
 DEFAULT_CONFIG = {
-    "enable_warp": False,
+    "enable_warp": True,
     "warp_license_key": "",
     "warp_exclude_domains": [
         "strem.fun", "*.strem.fun", "torrentio.strem.fun",
